@@ -26,18 +26,18 @@
 - I like tools that prove their own correctness: sandboxed test runs, evaluation harnesses and stress tests
 
 ### Currently building: Full-Stack Silicon (Dec 2026 to Feb 2027)
-- Linux device drivers on a Raspberry Pi 5 and in QEMU
+- [Linux device drivers](https://github.com/peninahde/kernel-drivers) developed in QEMU, then validated on a Raspberry Pi 5
 - My own RISC-V CPU in SystemVerilog, verified the way chip teams verify hardware
 - Next: a matrix-multiply accelerator attached to that CPU, driven by my own Linux driver
 
 ### Featured projects
 | Project | What it does | |
 |---|---|---|
+| [ICT Incident Data Platform](https://github.com/peninahde/ICT-Incident-Data-Platform) | Full-stack data platform from my internship, with ingestion pipelines and live dashboards | |
+| [kernel-drivers](https://github.com/peninahde/kernel-drivers) | Linux drivers from scratch (in progress): a `/dev/ringbuf` character device and a PCI driver for QEMU's `edu` device, on my own kernel build with lockdep and KASAN | |
 | [Patchwork](https://github.com/peninahde/patchwork) | Terminal coding agent that runs the full test suite in a locked-down Docker sandbox after every change | [Demo](https://drive.google.com/file/d/1EFuyMp5GwSi44svX0pdD9scT3-2BFmuO/view) |
+| [Multithreading & Sync Library](https://github.com/peninahde/Multithreading-and-Sync-Library) | Locks, semaphores and a writer-preference RW-lock in C, validated with 16-thread stress tests (with Avi Grad) | |
 | [sessions-lens](https://github.com/peninahde/sessions-lens) | Containerized backend for reviewing therapy sessions: FastAPI, RabbitMQ workers, transcription and LLM findings checked against the client's own words | [Demo](https://drive.google.com/file/d/1R9xlT72DRGUNZzPh5yhrkBka5X-mQwFH/view) |
 | [stardew-mine-analyzer](https://github.com/peninahde/stardew-mine-analyzer) | Reads health, energy and floor number from gameplay video to show where a mining run lost time | [Demo](https://drive.google.com/file/d/1PCsBNDpzt33HJSbqp72h5botko2DvGOz/view) |
-| [ICT Incident Data Platform](https://github.com/peninahde/ICT-Incident-Data-Platform) | Full-stack data platform from my internship, with ingestion pipelines and live dashboards | |
-| [Multithreading & Sync Library](https://github.com/peninahde/Multithreading-and-Sync-Library) | Locks, semaphores and a writer-preference RW-lock in C, validated with 16-thread stress tests (with Avi Grad) | |
-| [User-Level Threading Library](https://github.com/peninahde/User-Level-Threading-Library) | Preemptive Round-Robin thread scheduler in C (with Avi Grad) | |
 
 
