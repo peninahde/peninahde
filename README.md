@@ -9,12 +9,6 @@
   <img src="https://skillicons.dev/icons?i=py,c,linux,raspberrypi,docker,fastapi,rabbitmq,postgres,react,nodejs,git,githubactions" />
 </p>
 
-### GitHub stats
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=peninahde&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=peninahde&theme=tokyonight&hide_border=true" />
-</p>
-
 <p align="center">
   <a href="https://linkedin.com/in/peninah-deichman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/peninahde?tab=repositories"><img src="https://img.shields.io/badge/All_projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
