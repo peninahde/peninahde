@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Peninah</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&center=true&vCenter=true&width=600&lines=CS+student+in+Haifa+%7C+graduating+Aug+2027;Backend+%26+systems+in+Python+and+C;Building+my+own+RISC-V+CPU+right+now" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&center=true&vCenter=true&width=600&lines=CS+student+%7C+graduating+Aug+2027;Backend+%26+systems+in+Python+and+C;Building+my+own+RISC-V+CPU+right+now" alt="Typing intro" />
 </p>
 
 ### Tools I use
