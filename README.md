@@ -1,37 +1,36 @@
-<h1 align="center">Hi, I'm Peninah</h1>
+# Hi, I'm Peninah
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&center=true&vCenter=true&width=600&lines=CS+student+%7C+graduating+Aug+2027;Backend+%26+systems+in+Python+and+C;Building+my+own+RISC-V+CPU+right+now" alt="Typing intro" />
-</p>
+**I build backend, AI and low-level systems, and the tests that show they work.**
+Third-year Computer Science student at Reichman University, graduating August 2027. Looking for a student or junior software role.
 
-### Tools I use
-<p>
-  <img src="https://skillicons.dev/icons?i=py,c,linux,raspberrypi,docker,fastapi,rabbitmq,postgres,react,nodejs,git,githubactions" />
-</p>
+[LinkedIn](https://linkedin.com/in/peninah-deichman) · [Email](mailto:peninahdeichman@gmail.com)
 
-<p align="center">
-  <a href="https://linkedin.com/in/peninah-deichman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/peninahde?tab=repositories"><img src="https://img.shields.io/badge/All_projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+## Selected work
 
-### About me
-- Third-year Computer Science student, graduating August 2027
-- Passionate about the chip world: how software meets hardware, from Linux drivers down to the CPU
-- I like tools that prove their own correctness: sandboxed test runs, evaluation harnesses and stress tests
+**[sessions-lens](https://github.com/peninahde/sessions-lens): AI pipeline that must prove every claim**
+FastAPI and three RabbitMQ workers turn a session recording into findings. The code rejects any finding that doesn't cite something the client actually said. 154 offline tests. [Demo](https://drive.google.com/file/d/1R9xlT72DRGUNZzPh5yhrkBka5X-mQwFH/view)
 
-### Currently building: Full-Stack Silicon (Dec 2026 to Feb 2027)
-- [Linux device drivers](https://github.com/peninahde/kernel-drivers) developed in QEMU, then validated on a Raspberry Pi 5
-- My own RISC-V CPU in SystemVerilog, verified the way chip teams verify hardware
-- Next: a matrix-multiply accelerator attached to that CPU, driven by my own Linux driver
+**[patchwork](https://github.com/peninahde/patchwork): coding agent with a locked-down sandbox**
+Edits a Python project from a plain-English request, then runs the full test suite in a container with no network and no root. 108 tests. [Demo](https://drive.google.com/file/d/1EFuyMp5GwSi44svX0pdD9scT3-2BFmuO/view)
 
-### Featured projects
-| Project | What it does | |
-|---|---|---|
-| [ICT Incident Data Platform](https://github.com/peninahde/ICT-Incident-Data-Platform) | Full-stack data platform from my internship, with ingestion pipelines and live dashboards | |
-| [kernel-drivers](https://github.com/peninahde/kernel-drivers) | Linux drivers from scratch (in progress): a `/dev/ringbuf` character device and a PCI driver for QEMU's `edu` device, on my own kernel build with lockdep and KASAN | |
-| [Patchwork](https://github.com/peninahde/patchwork) | Terminal coding agent that runs the full test suite in a locked-down Docker sandbox after every change | [Demo](https://drive.google.com/file/d/1EFuyMp5GwSi44svX0pdD9scT3-2BFmuO/view) |
-| [Multithreading & Sync Library](https://github.com/peninahde/Multithreading-and-Sync-Library) | Locks, semaphores and a writer-preference RW-lock in C, validated with 16-thread stress tests (with Avi Grad) | |
-| [sessions-lens](https://github.com/peninahde/sessions-lens) | Containerized backend for reviewing therapy sessions: FastAPI, RabbitMQ workers, transcription and LLM findings checked against the client's own words | [Demo](https://drive.google.com/file/d/1R9xlT72DRGUNZzPh5yhrkBka5X-mQwFH/view) |
-| [stardew-mine-analyzer](https://github.com/peninahde/stardew-mine-analyzer) | Reads health, energy and floor number from gameplay video to show where a mining run lost time | [Demo](https://drive.google.com/file/d/1PCsBNDpzt33HJSbqp72h5botko2DvGOz/view) |
+**[kernel-drivers](https://github.com/peninahde/kernel-drivers): Linux character driver in C**
+Blocking ring buffer on my own ARM64 kernel build. 8 threads pushed 1 GB through a 4 KB buffer with no record lost, duplicated or damaged. PCI driver in progress.
 
+**[stardew-mine-analyzer](https://github.com/peninahde/stardew-mine-analyzer): computer vision for a game I play**
+Reads time, health and energy from a screen recording. Custom digit matching where standard text recognition failed. 78 tests. [Demo](https://drive.google.com/file/d/1PCsBNDpzt33HJSbqp72h5botko2DvGOz/view)
 
+**[Synchronization library](https://github.com/peninahde/Multithreading-and-Sync-Library) and [threading library](https://github.com/peninahde/User-Level-Threading-Library): C, team of 2**
+Locks, semaphores and a preemptive scheduler built from atomics and signals.
+
+## Experience
+
+**Software engineering intern, International Institute for Counter-Terrorism** (Mar to Jul 2026)
+Designed and built a full-stack platform for recording, reviewing and analysing incidents, to replace a manual spreadsheet process. React, Express and PostgreSQL. The code is private; I'm happy to walk through the design.
+
+## Also
+
+- Contributed 5 pull requests to [Branch & Conquer](https://github.com/oran-h/branch-and-conquer), a shared TypeScript strategy game, and reviewed 5 from classmates
+- In progress: a PCI driver with interrupts and DMA
+- Planned: a [RISC-V CPU](https://github.com/peninahde/rv32i-core) in SystemVerilog
+
+**Work in:** Python, C, JavaScript, SQL · FastAPI, Express, PostgreSQL, RabbitMQ, Docker · Linux kernel modules, QEMU
